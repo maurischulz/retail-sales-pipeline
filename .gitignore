@@ -1,0 +1,30 @@
+# Dados gerados (nunca versionar dados reais ou sintéticos)
+data/raw/
+data/processed/
+data/*.duckdb
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Airflow
+airflow_home/
+logs/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Java (PySpark)
+*.class
+derby.log
+metastore_db/
+spark-warehouse/

@@ -1,0 +1,3 @@
+# Airflow — instale após o requirements.txt
+# Testado com Python 3.11
+apache-airflow==2.8.1

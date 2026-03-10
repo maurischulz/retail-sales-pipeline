@@ -1,0 +1,6 @@
+# Core — processamento e warehouse
+pyspark==3.5.0
+duckdb==0.10.0
+pandas==2.1.4
+faker==22.0.0
+pyarrow==14.0.2  # necessário para toPandas() no PySpark
